@@ -1,0 +1,5 @@
+langchain-community
+chromadb
+pypdf
+pymupdf
+pdfplumber
